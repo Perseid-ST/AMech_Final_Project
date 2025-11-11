@@ -3,15 +3,16 @@ import numpy as np
 
 # Physical Constants
 G = 6.6743e-11  # Gravitational constant
-M = 1.989e30  # Mass of the Sun (kg)
+M = 1.989e30 
+#M = 0 # Mass of the Sun (kg)
 me = 5.972e24  # Mass of the Earth (kg)
 mj = 1.898e27  # Mass of Jupiter (kg)
-ma = 1e20  # Mass of the asteroid (kg)
+ma = 1e24  # Mass of the asteroid (kg)
 
 # Initial positions (in meters)
 starting_radius_earth = 149.6e9  # AU to meters
 starting_radius_jupiter = 778.5e9  # AU to meters (roughly 5.2 AU)
-starting_radius_asteroid = 813.6e9  # AU to meters (roughly 2.76 AU)
+starting_radius_asteroid = 778.6e9  # AU to meters (roughly 2.76 AU)
 starting_radius_sun = 0  # the sun is the center
 
 # Initial position vectors
@@ -29,7 +30,8 @@ sv = 0  # Sun's velocity
 # Velocity vectors
 earth_vel_vec = vector(ev, 0, 0)
 jupiter_vel_vec = vector(jv, 0, 0)
-asteroid_vel_vec = vector(av*10,-av,0)
+asteroid_vel_vec = vector(0,0,0)
+#asteroid_vel_vec = vector(-av*np.sqrt(2)/2,av,0)
 sun_vel_vec = vector(0, sv, 0)
 
 # Initial times
@@ -43,7 +45,6 @@ e_dt = 60*60*24
 j_dt = 60*60*24
 a_dt = 60*60*24
 s_dt = 60*60*24
-
 
 # Acceleration functions
 def earth_accel(earth_r, jupiter_r, asteroid_r):

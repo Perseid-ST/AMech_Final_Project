@@ -6,7 +6,7 @@ G = 6.6743e-11  # Gravitational constant
 M = 1.989e30  # Mass of the Sun (kg)
 me = 5.972e24  # Mass of the Earth (kg)
 mj = 1.898e27  # Mass of Jupiter (kg)
-ma = 9.393e20  # Mass of the asteroid (kg)
+ma = 1e20  # Mass of the asteroid (kg)
 
 # Initial positions (in meters)
 starting_radius_earth = 149.6e9  # AU to meters

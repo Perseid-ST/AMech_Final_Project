@@ -3,7 +3,7 @@ import numpy as np
 import sys
 import os
 sys.path.insert(0, os.path.abspath(os.path.join(os.path.dirname(__file__), '..')))
-from Definitions import *
+from AMech_Final_Project.Definitions import *
 
 #vpython simulation scene and objects: Earth, Jupiter, and Asteroid Simulation
 scene = canvas(title='Earth, Jupiter, and Asteroid Simulation', width=600, height=600, background=color.black)

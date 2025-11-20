@@ -46,7 +46,7 @@ j_dt = 60*60*24
 a_dt = 60*60*24
 s_dt = 60*60*24
 
-# Acceleration functions
+# Acceleration functions <--- these are very wrong
 def earth_accel(earth_r, jupiter_r, asteroid_r):
     """Calculate Earth's acceleration due to Sun, Jupiter, and asteroid"""
     return (-G*M*earth_r/mag(earth_r)**3) + (-G*mj*jupiter_r/mag(jupiter_r)**3) + (-G*ma*asteroid_r/mag(asteroid_r)**3)

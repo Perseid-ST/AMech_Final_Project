@@ -18,13 +18,29 @@ earth_pos_vec = vector(0, starting_radius_earth, 0)
 jupiter_pos_vec = vector(0, starting_radius_jupiter, 0)
 sun_pos_vec = vector(0, starting_radius_sun, 0)
 
+#res stuff for asteroid
+#ma = 1e14  # Mass of the asteroid (kg)
+#initial_theta_asteroid = np.radians(60)  
+#starting_radius_asteroid = 3.36e11  # AU to meters (roughly 2.25 AU)
+#asteroid_pos_vec = vector(starting_radius_asteroid, 0, 0)
+#av = 20000  # Asteroid's orbital velocity (example)
+#asteroid_vel_vec = vector(0, av, 0)
+
 #Trojan at L4 values for asteroid
-ma = 1e15  # Mass of the asteroid (kg)
-initial_theta_asteroid = np.radians(60)  
-starting_radius_asteroid = 7.7e11  # AU to meters (roughly 5.2 AU)
-asteroid_pos_vec = vector(starting_radius_asteroid*np.cos(initial_theta_asteroid), starting_radius_asteroid*np.sin(initial_theta_asteroid), 0)
-av = 13000  # Asteroid's orbital velocity (example)
-asteroid_vel_vec = vector(- av * np.sin(initial_theta_asteroid), av * np.cos(initial_theta_asteroid), 0)
+#ma = 1e15  # Mass of the asteroid (kg)
+#initial_theta_asteroid = np.radians(60)  
+#starting_radius_asteroid = 7.7e11  # AU to meters (roughly 5.2 AU)
+#asteroid_pos_vec = vector(starting_radius_asteroid*np.cos(initial_theta_asteroid), starting_radius_asteroid*np.sin(initial_theta_asteroid), 0)
+#av = 13000  # Asteroid's orbital velocity (example)
+#asteroid_vel_vec = vector(- av * np.sin(initial_theta_asteroid), av * np.cos(initial_theta_asteroid), 0)
+
+#Highly elliptical for asteroid
+ma = 1e13  # Mass of the asteroid (kg)
+initial_theta_asteroid = np.radians(15)  
+starting_radius_asteroid = 2.1e11  # AU to meters (roughly 2.25 AU)
+asteroid_pos_vec = vector(0, starting_radius_asteroid*np.cos(initial_theta_asteroid), starting_radius_asteroid*np.sin(initial_theta_asteroid))
+av = 31000  # Asteroid's orbital velocity (example)
+asteroid_vel_vec = vector(0, av, 0)
 
 
 # Initial velocities (in meters per second)
@@ -33,8 +49,8 @@ jv = 13.07e3  # Jupiter's orbital velocity
 sv = 0  # Sun's velocity
 
 # Velocity vectors
-earth_vel_vec = vector(ev, 0, 0)
-jupiter_vel_vec = vector(jv, 0, 0)
+earth_vel_vec = vector(-ev, 0, 0)
+jupiter_vel_vec = vector(-jv, 0, 0)
 sun_vel_vec = vector(0, sv, 0)
 
 # Initial times

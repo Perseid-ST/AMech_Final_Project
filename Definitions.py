@@ -7,31 +7,34 @@ M = 1.989e30
 #M = 0 # Mass of the Sun (kg)
 me = 5.972e24  # Mass of the Earth (kg)
 mj = 1.898e27  # Mass of Jupiter (kg)
-ma = 1e13  # Mass of the asteroid (kg)
 
 # Initial positions (in meters)
 starting_radius_earth = 149.6e9  # AU to meters
 starting_radius_jupiter = 778.5e9  # AU to meters (roughly 5.2 AU)
-starting_radius_asteroid = 500e9  # AU to meters (roughly 2.76 AU)
 starting_radius_sun = 0  # the sun is the center
 
 # Initial position vectors
 earth_pos_vec = vector(0, starting_radius_earth, 0)
 jupiter_pos_vec = vector(0, starting_radius_jupiter, 0)
-asteroid_pos_vec = vector(0, starting_radius_asteroid, 0)
 sun_pos_vec = vector(0, starting_radius_sun, 0)
+
+#Trojan at L4 values for asteroid
+ma = 1e15  # Mass of the asteroid (kg)
+initial_theta_asteroid = np.radians(60)  
+starting_radius_asteroid = 7.7e11  # AU to meters (roughly 5.2 AU)
+asteroid_pos_vec = vector(starting_radius_asteroid*np.cos(initial_theta_asteroid), starting_radius_asteroid*np.sin(initial_theta_asteroid), 0)
+av = 13000  # Asteroid's orbital velocity (example)
+asteroid_vel_vec = vector(- av * np.sin(initial_theta_asteroid), av * np.cos(initial_theta_asteroid), 0)
+
 
 # Initial velocities (in meters per second)
 ev = 29.78e3  # Earth's orbital velocity
 jv = 13.07e3  # Jupiter's orbital velocity
-av = 18.85e2  # Asteroid's orbital velocity (example)
 sv = 0  # Sun's velocity
 
 # Velocity vectors
 earth_vel_vec = vector(ev, 0, 0)
 jupiter_vel_vec = vector(jv, 0, 0)
-asteroid_vel_vec = vector(av,0,0)
-#asteroid_vel_vec = vector(-av*np.sqrt(2)/2,av,0)
 sun_vel_vec = vector(0, sv, 0)
 
 # Initial times

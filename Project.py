@@ -6,7 +6,7 @@ sys.path.insert(0, os.path.abspath(os.path.join(os.path.dirname(__file__), '..')
 from Definitions import *
 
 #vpython simulation scene and objects: Earth, Jupiter, and Asteroid Simulation
-scene = canvas(title='Earth, Jupiter, and Asteroid Simulation', width=600, height=600, background=color.black, fullscreen=False)
+scene = canvas(title='Earth, Jupiter, and Elliptical Asteroid Simulation', width=600, height=600, background=color.black, fullscreen=False)
 sun = sphere(pos=sun_pos_vec, radius=6.96e10, color=color.yellow, make_trail = True, retain=100)  # Sun, raised for visibility
 earth = sphere(pos=earth_pos_vec, radius=6.371e8, color=color.green, make_trail=True, retain=100)  # Earth
 jupiter = sphere(pos=jupiter_pos_vec, radius=6.991e9, color=color.orange, make_trail=True, retain=1000)  # Jupiter

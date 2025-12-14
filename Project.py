@@ -18,12 +18,12 @@ print(scene.objects)
 # Moving the objects:
 while True:
     rate(100)
-    
+
     earth_pos_vec, earth_vel_vec, te = earth_rk4(earth_pos_vec, earth_vel_vec, jupiter_pos_vec, asteroid_pos_vec, te, e_dt)
     earth.pos = earth_pos_vec
-    
+
     jupiter_pos_vec, jupiter_vel_vec, tj = jupiter_rk4(jupiter_pos_vec, jupiter_vel_vec, earth_pos_vec, asteroid_pos_vec, tj, j_dt)
     jupiter.pos = jupiter_pos_vec
-    
+
     asteroid_pos_vec, asteroid_vel_vec, ta = asteroid_rk4(asteroid_pos_vec, asteroid_vel_vec, earth_pos_vec, jupiter_pos_vec, ta, a_dt)
     asteroid.pos = asteroid_pos_vec

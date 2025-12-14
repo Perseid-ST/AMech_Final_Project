@@ -154,7 +154,7 @@ L = T_tot - U
 L_clean  = L.xreplace(subs_dict)
 print("Lagrangian:", simplify(L_clean))
 #EOMS for xe, ye, xa, ya, xj, yj
-#xe 
+#xe
 dL_dxe = sp.diff(L, xe)          # ∂L/∂xe
 dL_dxedot = sp.diff(L, xe_dot)   # ∂L/∂xe_dot
 d_dt_dL_dxedot = sp.diff(dL_dxedot, t)
@@ -190,7 +190,7 @@ dL_dzadot = sp.diff(L, za_dot)   # ∂L/∂za_dot
 d_dt_dL_dzadot = sp.diff(dL_dzadot, t)
 unclean_za_eom = sp.simplify(d_dt_dL_dzadot - dL_dza) #eom for za
 
-#xj 
+#xj
 dL_dxj = sp.diff(L, xj)          # ∂L/∂xj
 dL_dxjdot = sp.diff(L, xj_dot)   # ∂L/∂xj_dot
 d_dt_dL_dxjdot = sp.diff(dL_dxjdot, t)

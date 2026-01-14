@@ -6,8 +6,6 @@ name = "pypi"
 [packages]
 vpython = "*"
 numpy = "*"
+sympy = "*"
 
 [dev-packages]
-
-[requires]
-python_version = "3.13"
